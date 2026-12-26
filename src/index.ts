@@ -26,9 +26,14 @@ export interface Extensions {
   /** Auto-track clicks on elements with `data-clamp-event` attributes. */
   dataAttributes?: boolean;
   /**
-   * Fire `section_viewed` once per session per element with
+   * Fire `section_viewed` once per page per section name with
    * `data-clamp-section="<name>"` when it scrolls into view. Useful for
    * measuring which sections of a page actually get seen.
+   *
+   * `threshold` (default 0.4) is a ceiling. A section taller than the
+   * viewport cannot reach a high visibility ratio no matter how far it is
+   * scrolled through, so one that cannot physically hit `threshold`
+   * qualifies on the largest fraction it could ever show instead.
    */
   sectionViews?: boolean | { threshold: number };
 }

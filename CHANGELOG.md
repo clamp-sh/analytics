@@ -1,5 +1,17 @@
 # @clamp-sh/analytics
 
+## 0.13.2
+
+### Patch Changes
+
+- [`cbe8af2`](https://github.com/clamp-sh/clamp/commit/cbe8af2367969197490833ea0b8b07fb773ce34d) Thanks [@sbj-o](https://github.com/sbj-o)! - Section views now count once per page instead of once per page load, so a section shared across pages (a FAQ, a gifting band) still reports on the second page of a client-side navigation.
+
+## 0.13.1
+
+### Patch Changes
+
+- [`c63ae30`](https://github.com/clamp-sh/clamp/commit/c63ae30eb6b8e1567f37605c6bf6c4820bea644d) Thanks [@sbj-o](https://github.com/sbj-o)! - Section views now fire for sections taller than the viewport. `threshold` is treated as a ceiling: an element that cannot physically reach it qualifies on the largest fraction it could ever show, so long sections are no longer silently unmeasurable.
+
 ## 0.13.0
 
 ### Minor Changes
